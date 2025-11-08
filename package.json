@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json.schemastore.org/package",
+  "name": "namastereact",
+  "version": "1.0.0",
+  "description": "this is namaste react by varun solanki",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "react",
+    "namaste",
+    "react"
+  ],
+  "author": "Varun Solanki",
+  "license": "ISC"
+}
